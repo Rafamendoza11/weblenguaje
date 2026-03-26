@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="">
+    <title>SportStyle News</title>
+    <link href="file:///C:/Users/alumno/Desktop/lenguaje%20de%20marcas/html%20css/index.html" />
+    <updated>2026-03-26T10:00:00Z</updated>
+    <author>
+        <name>Equipo ZapaStore</name>
+    </author>
+    <id></id>
+
+    <entry>
+        <title>Tendencias en ropa deportiva para 2026</title>
+        <link href="https://www.eleconomista.es/tecnologia/noticias/13833293/03/26/espana-tendra-contenedores-inteligentes-que-te-pagaran-por-reciclar-ropa.html" />
+        <id>https://www.eleconomista.es/tecnologia/noticias/13833293/03/26/espana-tendra-contenedores-inteligentes-que-te-pagaran-por-reciclar-ropa.html</id>
+        <summary>Descubre los colores, tejidos sostenibles y diseños que marcarán la moda deportiva este año.</summary>
+        <updated>2026-03-25T09:00:00Z</updated>
+    </entry>
+
+    <entry>
+        <title>El auge del athleisure en el día a día</title>
+        <link href="http://abc.es/deportes/alfinaldelapalmera/noticias-betis/betico-fidalgo-luce-ropa-seleccion-mexicana-primera-20260325105044-nts.html" />
+        <id>http://abc.es/deportes/alfinaldelapalmera/noticias-betis/betico-fidalgo-luce-ropa-seleccion-mexicana-primera-20260325105044-nts.html</id>
+        <summary>La ropa deportiva se consolida como tendencia urbana, combinando comodidad y estilo.</summary>
+        <updated>2026-03-24T12:30:00Z</updated>
+    </entry>
+
+    <entry>
+        <title>Nuevas tecnologías en tejidos deportivos</title>
+        <link href="https://www.telecinco.es/noticias/cultura/20260324/adios-estilo-clasico-ropa-masculino-sin-etiquetas-reinventa-tendencias-actuales-moda_18_018710734.html" />
+        <id>https://www.telecinco.es/noticias/cultura/20260324/adios-estilo-clasico-ropa-masculino-sin-etiquetas-reinventa-tendencias-actuales-moda_18_018710734.html</id>
+        <summary>Materiales transpirables, inteligentes y ecológicos revolucionan la industria del deporte.</summary>
+        <updated>2026-03-23T15:45:00Z</updated>
+    </entry>
+
+</feed>
